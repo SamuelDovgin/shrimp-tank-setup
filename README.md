@@ -24,7 +24,7 @@ Source Markdown lives in `research/`. The viewer/search index is generated from 
 python3 scripts/build_archive.py
 ```
 
-See the archive for primary studies, official guidance, husbandry knowledge and community reports. Tier rankings are qualitative project-specific synthesis. External sources are linked rather than copied/mirrored. Test and purchase costs are planning estimates, not current retailer prices; do not use the guide as a guarantee of animal welfare or indefinite unattended operation.
+See the archive for primary studies, official guidance, husbandry knowledge and community reports. Tier rankings are qualitative project-specific synthesis. External sources are linked rather than copied/mirrored. The builder now compares itemized 20-long and 10-gallon planning ranges and shows a separate Amazon route inside every component dropdown. Amazon price snapshots were read with a Tinley Park, Illinois delivery ZIP on Dec 30, 2026; a NYC buyer must check their ZIP, seller, stock, tax and delivery before ordering. The ranges are planning estimates, not a cart quote. Do not use the guide as a guarantee of animal welfare or indefinite unattended operation.
 
 ## Publishing
 

@@ -34,7 +34,7 @@ const D = {
     ["Conductivity / TDS","Establish stable baseline","Trend only, not a measure of calcium or proof of safety."]
   ],
   shopping:[
-    ["Tank","Aqueon 20-gallon long, rimmed glass or equivalent","1",30,65,"30¼ × 12½ × 12¾ in example. Measure stand first."],
+    ["Tank","Aqueon 20-gallon long, rimmed glass or equivalent","1",30,100,"30¼ × 12½ × 12¾ in example. Amazon listing was $99.99 when checked; local bare-tank pickup may cost less. Measure stand first."],
     ["Lid","Aqueon Versa-Top 30 × 12 in (verify fit)","1",18,35,"Leave air-line passage and ventilation."],
     ["Filter","Aquarium Co-Op medium coarse sponge + Tetra Whisper 20, tubing/check valve","1 set",22,45,"Size for circulation; choose an adjustable quiet pump."],
     ["Light","hygger HG978 26 W (30–36 in) or comparable dimmable LED + timer","1",30,65,"Moderate light, six hours/day initially."],
@@ -46,6 +46,20 @@ const D = {
     ["Test kit","API Freshwater Master + API GH/KH liquid kits","1 set",42,65,"Thermometer and conductivity meter as appropriate."],
     ["Supplies","Conditioner, root tabs, complete food, dedicated bucket/siphon","1 set",25,45,"No soap or concentrated mineral/medication dosing."],
     ["Livestock","Fire Red Neocaridina davidi, same line","10–15",25,60,"After confirmed cycle and maturation; breeder-matched chemistry."]
+  ],
+  shopping10g:[
+    ["Tank","Standard rimmed 10-gallon glass tank","1",35,55,"A basic tank is the price baseline; the Amazon starter-kit link costs more and bundles equipment."],
+    ["Lid","Fitted 20 × 10 in glass top","1",18,30,"Check the tank rim and leave a neat airline gap."],
+    ["Filter","Small coarse sponge, quiet air pump, airline and check valve","1 set",15,30,"Tune bubbles for gentle flow; preserve access for cleaning."],
+    ["Light","18–24 in planted LED with timer","1",16,40,"Start around six hours/day at low-to-moderate output."],
+    ["Substrate","Dark inert fine gravel, roughly 10–20 lb","1–2 bags",15,30,"Use about 1½–2 in; measure actual floor area and bag weight."],
+    ["Hardscape","Known-origin inert rock and small aquarium wood","1 wood, 1–3 stones",12,30,"Choose in person when practical; test uncertain stone separately."],
+    ["Carpet","Marsilea hirsuta tissue culture","2–4 cups",15,36,"Fewer cups cost less but take longer to spread."],
+    ["Other plants","Anubias petite, Java moss and 1–2 crypts","1 each / small portions",18,35,"Prefer exact species and clean, healthy stock."],
+    ["Marimo","Genuine Aegagropila linnaei","1–2 balls",10,25,"Conditional estimate only; do not buy without traceable lawful sourcing."],
+    ["Test kit","Freshwater Master + GH/KH liquid kits and thermometer","1 set",42,65,"Check the actual apartment tap before choosing minerals."],
+    ["Supplies","Conditioner, root tabs, shrimp food, bucket and siphon","1 set",20,35,"Small portions and a dedicated no-soap bucket."],
+    ["Livestock","Fire Red Neocaridina davidi, one source","8–10",25,40,"After cycle and maturation; match seller water and delivery conditions."]
   ],
   ranks:{
     tanks:[
@@ -150,6 +164,45 @@ const D = {
     "plant-science":{title:"Plant science & Illinois marimo status",icon:"🔬",desc:"Marimo physiology, aquatic nitrogen uptake, carbon/light limits, and official Illinois invasive-species resources."},
     "nutrition-welfare":{title:"Nutrition, welfare & copper",icon:"🍃",desc:"Direct Neocaridina nutrition papers and practical feeding, stocking, molt and copper guidance."},
     "science":{title:"Scientific paper briefs",icon:"🔬",desc:"Primary findings and limitations of relevant aquarium microbiology, biofilm, and mineral physiology."}
+  }
+};
+
+// Product shortcuts are kept separate from the ranked retailer choices so every component
+// has an Amazon route without changing the setup's fit/value ranking.
+D.amazonOptions = {
+  "20long": {
+    "Tank":[{label:"Aqueon 20-gallon-long glass aquarium",url:"https://www.amazon.com/dp/B0H3MKJV7B",price:"$99.99 seen Dec 30",note:"Confirm seller, exact 30 × 12 in footprint and delivery condition; NYC price/stock may differ."}],
+    "Support / stand":[{label:"30 × 12 in 20–30 gallon stand",url:"https://www.amazon.com/dp/B0CWCVBYC5",note:"The listed top matches the long footprint; verify a documented load rating above the filled tank weight plus a safety margin."}],
+    "Lid":[{label:"29.21 × 11.69 in glass canopy",url:"https://www.amazon.com/dp/B0H5SKPLHT",price:"about $33.99 seen Dec 30",note:"Check the rim, center brace and hinge clearance against the exact tank before ordering."}],
+    "Temperature monitoring and conditional heater":[{label:"AQUANEAT two-pack digital aquarium thermometers",url:"https://www.amazon.com/dp/B09JNGZFMP",price:"$8.99 seen Dec 30",note:"The thermometer is the default purchase. Add a suitably sized adjustable heater only if measured winter temperatures require it."}],
+    "Filter and air pump":[{label:"AQUANEAT coarse sponge filter",url:"https://www.amazon.com/dp/B078Q29JT4",price:"$7.88 seen Dec 30",note:"Check the selected size for a 20-long; pair with a quiet air pump, airline, check valve and flow valve."},{label:"Tetra Whisper air pump",url:"https://www.amazon.com/dp/B0009YJ4N6",price:"$17.39 seen Dec 30",note:"Match the pump's listed tank range to the sponge and tune the bubbles gently."}],
+    "Planted LED and timer":[{label:"AQUANEAT LED, 30–38 in",url:"https://www.amazon.com/dp/B07G91L6FV",price:"$32.25 seen Dec 30",note:"Length fits the 20-long. Verify timer behavior and lid/leg clearance; start with a short photoperiod."}],
+    "Substrate":[{label:"Aqua Natural Diamond Black fine gravel, 10 lb",url:"https://www.amazon.com/dp/B08RHMYV4C",price:"$14.69 per bag seen Dec 30",note:"Plan about two bags for this footprint; confirm the delivered grain size and rinse thoroughly."}],
+    "Living carpet":[{label:"Marsilea hirsuta live aquarium plant",url:"https://www.amazon.com/dp/B0BR8LL436",price:"$21.99 seen Dec 30",note:"Marketplace listing: verify the seller, exact species, plant condition and current stock before ordering."}],
+    "Hardscape":[{label:"Search Amazon for aquarium spider wood and inert lava rock",url:"https://www.amazon.com/s?k=aquarium+spider+wood+driftwood+lava+rock",note:"Select aquarium-specific, untreated pieces. Check actual dimensions, shipping and stone material; test uncertain stone separately."}],
+    "Companion plants":[{label:"Search Amazon for Anubias nana petite and Java moss",url:"https://www.amazon.com/s?k=Anubias+nana+petite+Java+moss+aquarium+live+plant",note:"This is a search link, not a vetted seller. Confirm exact species, submerged growth and pest/hitchhiker policy."}],
+    "Marimo":[{label:"Search Amazon for genuine Aegagropila linnaei",url:"https://www.amazon.com/s?k=genuine+Aegagropila+linnaei+marimo+traceable+origin",note:"Sourcing check only. Do not order unless the seller documents traceable lawful origin; a listing or visual inspection cannot establish freedom from tiny invasive mussel larvae."}],
+    "Water test kits":[{label:"API Freshwater Master Test Kit",url:"https://www.amazon.com/dp/B000255NCI",price:"$35.98 seen Dec 30",note:"Measures ammonia, nitrite, nitrate and pH; pair with the separate GH/KH test."},{label:"API GH/KH liquid test kit",url:"https://www.amazon.com/dp/B003SNCHMA",price:"$11.98 seen Dec 30",note:"Use with the Master Kit to assess the actual NYC apartment tap."}],
+    "Conditioner, mineral plan and root tabs":[{label:"Seachem Prime water conditioner",url:"https://www.amazon.com/dp/B000255PFI",price:"$8.88 seen Dec 30",note:"Dose only for measured replacement-water volume."},{label:"API Root Tabs",url:"https://www.amazon.com/dp/B003OYMOWQ",price:"$9.98 seen Dec 30",note:"Use only under rooted plants and follow the label. Buy GH/KH minerals only if the tap tests below the shrimp source target."}],
+    "Cleaning and feeding supplies":[{label:"Aquarium gravel vacuum",url:"https://www.amazon.com/dp/B09PD1RP5Z",price:"$16.91 seen Dec 30",note:"Use gently around the carpet and rotate the area cleaned."},{label:"Hikari Shrimp Cuisine, 0.35 oz",url:"https://www.amazon.com/dp/B001XRR26E",price:"$6.99 seen Dec 30",note:"Offer tiny portions; remove uneaten food after a few hours."}],
+    "Shrimp":[{label:"10+ Fire Red Neocaridina listing",url:"https://www.amazon.com/dp/B0DXXS6P34",price:"$31.99 seen Dec 30",note:"Marketplace listing only, not a vetted seller recommendation. Check seller water values, live-arrival terms, dispatch weather and arrival timing; the NYC specialty-shop options remain preferred."}]
+  },
+  "10g": {
+    "Tank":[{label:"Aqueon 10-gallon starter kit",url:"https://www.amazon.com/dp/B0DT1VKK9S",price:"$119.99 seen Dec 30",note:"This is a bundle with filter, LED and heater, not a bare tank. Compare the bundle against buying the selected sponge, light and thermometer separately; avoid duplicate gear."}],
+    "Support / stand":[{label:"Snughome 10–20 gallon aquarium stand",url:"https://www.amazon.com/dp/B0DM1C4MPD",price:"$33.24 seen Dec 30",note:"Verify the actual top dimensions and documented load rating for a filled 10-gallon tank before ordering."}],
+    "Lid":[{label:"10-gallon glass canopy, 19.33 × 9.65 in",url:"https://www.amazon.com/dp/B0GHQ987CN",price:"$26.99 seen Dec 30",note:"Confirm it fits the chosen tank rim and leaves a controlled airline gap."}],
+    "Temperature monitoring and conditional heater":[{label:"AQUANEAT two-pack digital aquarium thermometers",url:"https://www.amazon.com/dp/B09JNGZFMP",price:"$8.99 seen Dec 30",note:"The thermometer is the default purchase. Add a small adjustable heater only if measured winter temperatures require it."}],
+    "Filter and air pump":[{label:"AQUANEAT small sponge filter",url:"https://www.amazon.com/dp/B078HDL21V",price:"$6.98 seen Dec 30",note:"Check the selected size for 10 gallons; pair with quiet aeration, airline and a check valve."},{label:"Tetra Whisper air pump",url:"https://www.amazon.com/dp/B0009YJ4N6",price:"$17.39 seen Dec 30",note:"Match the pump's listed tank range and tune the bubbles gently."}],
+    "Planted LED and timer":[{label:"SEAOURA planted LED, 18–24 in",url:"https://www.amazon.com/dp/B0B4VF8X5N",price:"$23.99 seen Dec 30",note:"The length range fits a standard 10-gallon tank. Verify timer behavior and lid clearance."}],
+    "Substrate":[{label:"Aqua Natural Diamond Black fine gravel, 10 lb",url:"https://www.amazon.com/dp/B08RHMYV4C",price:"$14.69 per bag seen Dec 30",note:"One or two bags may suit the chosen depth; measure the actual footprint and rinse thoroughly."}],
+    "Living carpet":[{label:"Marsilea hirsuta live aquarium plant",url:"https://www.amazon.com/dp/B0BR8LL436",price:"$21.99 seen Dec 30",note:"Marketplace listing: verify seller, exact species, plant condition and current stock before ordering."}],
+    "Hardscape":[{label:"Search Amazon for aquarium spider wood and inert lava rock",url:"https://www.amazon.com/s?k=aquarium+spider+wood+driftwood+lava+rock",note:"Select aquarium-specific, untreated pieces. Check dimensions and shipping; test uncertain stone separately."}],
+    "Companion plants":[{label:"Search Amazon for Anubias nana petite and Java moss",url:"https://www.amazon.com/s?k=Anubias+nana+petite+Java+moss+aquarium+live+plant",note:"This is a search link, not a vetted seller. Confirm exact species, submerged growth and pest/hitchhiker policy."}],
+    "Marimo":[{label:"Search Amazon for genuine Aegagropila linnaei",url:"https://www.amazon.com/s?k=genuine+Aegagropila+linnaei+marimo+traceable+origin",note:"Sourcing check only. Do not order unless the seller documents traceable lawful origin; visual inspection cannot rule out tiny invasive mussel larvae."}],
+    "Water test kits":[{label:"API Freshwater Master Test Kit",url:"https://www.amazon.com/dp/B000255NCI",price:"$35.98 seen Dec 30",note:"Measures ammonia, nitrite, nitrate and pH; pair with the separate GH/KH test."},{label:"API GH/KH liquid test kit",url:"https://www.amazon.com/dp/B003SNCHMA",price:"$11.98 seen Dec 30",note:"Use with the Master Kit to assess the actual NYC apartment tap."}],
+    "Conditioner, mineral plan and root tabs":[{label:"Seachem Prime water conditioner",url:"https://www.amazon.com/dp/B000255PFI",price:"$8.88 seen Dec 30",note:"Dose only for measured replacement-water volume."},{label:"API Root Tabs",url:"https://www.amazon.com/dp/B003OYMOWQ",price:"$9.98 seen Dec 30",note:"Use only under rooted plants and follow the label. Buy GH/KH minerals only if the tap tests below the shrimp source target."}],
+    "Cleaning and feeding supplies":[{label:"Aquarium gravel vacuum",url:"https://www.amazon.com/dp/B09PD1RP5Z",price:"$16.91 seen Dec 30",note:"Use gently around the carpet and rotate the area cleaned."},{label:"Hikari Shrimp Cuisine, 0.35 oz",url:"https://www.amazon.com/dp/B001XRR26E",price:"$6.99 seen Dec 30",note:"Offer tiny portions; remove uneaten food after a few hours."}],
+    "Shrimp":[{label:"10+ Fire Red Neocaridina listing",url:"https://www.amazon.com/dp/B0DXXS6P34",price:"$31.99 seen Dec 30",note:"Marketplace listing only, not a vetted seller recommendation. Check seller water values, live-arrival terms, dispatch weather and arrival timing; the NYC specialty-shop options remain preferred."}]
   }
 };
 
