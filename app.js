@@ -202,5 +202,24 @@ function bindJournal(){
  $("#export").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="shrimp-lab-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$("#backup-message").textContent="Backup exported."});
  $("#import").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!data||typeof data.checks!=="object"||data.checks===null||!Array.isArray(data.logs)||!Array.isArray(data.notes)||data.logs.some(r=>typeof r?.id!=="string"||typeof r.date!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(r.date))||data.notes.some(r=>typeof r?.id!=="string"||typeof r.date!=="string"||typeof r.body!=="string"))throw Error("Invalid backup format");if(!confirm("Replace existing local logs and checklists with this backup?"))return;state=data;if(!save())throw Error("Storage unavailable");render();$("#backup-message").textContent="Backup restored."}catch(err){$("#backup-message").textContent="Import failed: "+err.message}finally{e.target.value=""}});
 }
+// Open the iOS/native share sheet when available, otherwise copy a clean deep link.
+$("#share-guide").addEventListener("click",async()=>{
+ const button=$("#share-guide"),feedback=$("#share-feedback");
+ const url=new URL(location.href);
+ url.search="";
+ try{
+  if(typeof navigator.share==="function"){
+   await navigator.share({title:"The Shrimp Lab",text:"A research-backed planted shrimp aquarium guide",url:url.href});
+   feedback.textContent="Share completed.";
+   return;
+  }
+ }catch(e){if(e?.name==="AbortError"){feedback.textContent="Sharing canceled.";return;}}
+ try{
+  await navigator.clipboard.writeText(url.href);
+  feedback.textContent="Link copied.";
+  button.title="Link copied!";
+  setTimeout(()=>{button.title="Share this guide";},2000);
+ }catch{window.prompt("Copy this link:",url.href);}
+});
 window.addEventListener("hashchange",render);
 render();

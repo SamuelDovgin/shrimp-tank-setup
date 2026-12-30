@@ -25,7 +25,7 @@ jobs:
           python3 scripts/check_site.py
           node scripts/test_routes.cjs
           mkdir -p _site
-          cp index.html style.css app.js data.js archive.js .nojekyll _site/
+          cp index.html style.css app.js data.js archive.js manifest.webmanifest .nojekyll _site/
           cp -r assets research _site/
       - uses: actions/upload-pages-artifact@v3
         with:

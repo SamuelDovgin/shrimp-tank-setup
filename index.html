@@ -6,7 +6,29 @@
 <meta name="description" content="A research-backed guide to a beautiful, stable, low-maintenance planted freshwater shrimp aquarium.">
 <meta name="theme-color" content="#193c32">
 <title>The Shrimp Lab — Planted aquarium research hub</title>
-<link rel="icon" href="assets/favicon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Shrimp Lab">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Shrimp Lab">
+<meta property="og:title" content="The Shrimp Lab">
+<meta property="og:description" content="Build a beautiful, low-maintenance planted shrimp aquarium. Research, care guides, and aquarium planning tools.">
+<meta property="og:url" content="https://samueldovgin.github.io/shrimp-tank-setup/">
+<meta property="og:image" content="https://samueldovgin.github.io/shrimp-tank-setup/assets/shrimp-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="A cute coral-red shrimp mascot on a deep green background">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The Shrimp Lab">
+<meta name="twitter:description" content="A research-backed guide to a beautiful, low-maintenance planted shrimp aquarium.">
+<meta name="twitter:image" content="https://samueldovgin.github.io/shrimp-tank-setup/assets/shrimp-share.png">
+<meta name="twitter:image:alt" content="A cute coral-red shrimp mascot on a deep green background">
+<link rel="canonical" href="https://samueldovgin.github.io/shrimp-tank-setup/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="style.css">
 <script defer src="data.js"></script>
 <script defer src="archive.js"></script>
@@ -15,9 +37,13 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
- <a class="brand" href="#home"><span class="brandmark">🦐</span><span>The Shrimp Lab<small>PLANTED AQUARIUM GUIDE</small></span></a>
+ <a class="brand" href="#home"><img class="brandmark" src="assets/icon-192.png" alt="" width="43" height="43"><span>The Shrimp Lab<small>PLANTED AQUARIUM GUIDE</small></span></a>
  <nav class="top-actions" aria-label="Main sections"><a href="#ideal">Ideal setup</a><a href="#maintenance">Maintenance guide</a><a href="#archive">Research archive</a></nav>
- <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+ <div class="header-controls">
+  <button id="share-guide" type="button" aria-label="Share this guide" title="Share this guide"><span aria-hidden="true" class="share-glyph">↑</span><span class="share-label">Share</span></button>
+  <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+ </div>
+ <span id="share-feedback" class="sr-only" role="status" aria-live="polite"></span>
 </header>
 <div class="layout">
  <aside id="sidebar"><nav id="navigation" aria-label="All topics"></nav><div class="sidebar-note"><span class="tiny-dot"></span> Evidence-first field guide<br><small>Last research pass: Dec 2026</small></div></aside>
