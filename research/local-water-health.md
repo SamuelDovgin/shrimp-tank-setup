@@ -11,6 +11,17 @@ Tinley Park purchases Lake Michigan water via Oak Lawn from Chicago. Its treatme
 - [USGS: Hardness of water](https://www.usgs.gov/water-science-school/science/hardness-water) — scientific explanation of calcium and magnesium hardness.
 - [EPA: Common health questions related to monochloramine](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P101B1JN.TXT) — chlorine/chloramine removal for aquaria. Do not rely on untreated standing tap water.
 
+## Recipient water profile: New York City
+
+For the NYC recipient setup, the 2025 DEP report is the relevant city-system reference. It recorded **hardness 18–100 mg/L as CaCO₃ (average 32 mg/L)** across 313 samples, and **alkalinity 16–72 mg/L as CaCO₃ (average 25 mg/L)** across 295 samples. The averages convert to about **1.8 dGH** and **1.4 dKH-equivalent**, below this guide’s 6–10 dGH / 2–6 dKH working target for Neocaridina. DEP says the city receives Croton, Catskill/Delaware or blended sources; Croton water is moderately hard, while Catskill/Delaware water is soft or slightly hard. Those distribution results are a reason to test, not a prediction for one apartment faucet. The actual building can differ because of source blend, plumbing and any point-of-use or whole-home softener.
+
+**Action:** draw an unsoftened cold-water sample from the planned aquarium tap and use liquid GH/KH tests plus pH, nitrate and chlorine/chloramine conditioner. Ask the shrimp seller for source values. If the tap matches both the animal source and operating range, use conditioned tap and avoid extra mineral dosing. If it is too soft, consider a consistent RO/fully desalted water recipe with an appropriate Neocaridina remineralizer mixed outside the tank; verify GH and KH in the prepared batch. Do not dose the aquarium based only on the city average, and do not make abrupt corrections around shrimp.
+
+- [NYC DEP 2025 Drinking Water Supply and Quality Report, results table](https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf#page=13) — hardness, alkalinity, calcium and chlorine results.
+- [NYC DEP drinking-water FAQ: hardness](https://www.nyc.gov/site/dep/water/drinking-water-frequently-asked-questions.page) — citywide average of about 1.8 grains per gallon and discussion of Croton versus Catskill/Delaware source hardness.
+- [NYC311 water hardness](https://portal.311.nyc.gov/article/?kanumber=KA-01773) — the City does not supply property-level hardness readings; consult the report and test the aquarium faucet.
+- [SaltyShrimp Shrimp Mineral GH/KH+](https://www.saltyshrimp.de/english/shrimp_mineral_gh_kh_plus.html) — product maker says this formulation is for remineralizing RO / fully desalted water for neutral-water shrimp. A U.S. listing is available from [The Shrimp Farm](https://www.theshrimpfarm.com/brands/salty-shrimp-shrimp-mineral-gh-kh.html). Mix outside the tank and follow the current package directions; never assume this is needed for every NYC faucet.
+
 ## Maintenance: user experiences, not safety guarantees
 
 - [Reddit: how often should I do water changes in a heavily planted nano shrimp tank?](https://www.reddit.com/r/shrimptank/comments/wrjgz1) — hobbyists describe 10–20% weekly, two-week changes, and occasional longer intervals based on observed stability. Small uncontrolled sample.

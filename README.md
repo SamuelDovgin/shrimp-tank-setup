@@ -14,7 +14,7 @@ Open http://localhost:8000. You can also open index.html directly in a browser f
 
 ## Research-backed starting point
 
-A standard rimmed 20-gallon long tank, Marsilea hirsuta foreground, 2–3 marimo (conditional on safe legal sourcing), Fire Red Neocaridina, inert dark fine gravel, air-driven sponge filter, timer-controlled moderate LED and no pressurized CO₂. Confirm the actual tap-water profile, stand rating and temperature before ordering. Fishless cycle and allow biological maturation before shrimp. The proposed multiweek maintenance interval is conditional on demonstrated stability; begin with weekly testing and regular changes. The hero image is an AI-generated concept, not empirical footage of the selected build.
+A standard rimmed 20-gallon long tank is the default for more carpet area and water volume; a complete standard 10-gallon version is also available for a smaller apartment footprint. Both use a Marsilea hirsuta foreground, genuine marimo only after traceable sourcing checks, same-line Fire Red Neocaridina, inert dark fine gravel, an air-driven sponge filter, a timer-controlled moderate LED and no pressurized CO₂. Confirm tap-water values, stand rating, temperature and current NYC pickup stock before ordering. Fishless-cycle and allow biological maturation before shrimp. The proposed multiweek maintenance interval is conditional on demonstrated stability; begin with weekly testing and regular changes. Product dropdowns rank direct links by fit and value. The hero image is an AI-generated concept, not empirical footage of the selected build.
 
 ## Research archive
 
